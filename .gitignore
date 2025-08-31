@@ -1,0 +1,26 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+env/
+venv/
+
+# Build / dist hasil PyInstaller
+build/
+dist/
+*.spec
+
+# Log
+*.log
+
+# IDE/Editor
+.vscode/
+.idea/
+
+# Windows / Mac OS
+Thumbs.db
+.DS_Store
